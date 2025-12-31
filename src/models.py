@@ -1,0 +1,9 @@
+# src/models.py
+from dataclasses import dataclass
+
+@dataclass
+class Task:
+    id: int
+    title: str
+    description: str
+    status: str  # 'pending' or 'completed'
